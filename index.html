@@ -90,13 +90,13 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.6rem,3.6vw,2.2rem)
 .trilho{display:flex;width:max-content;animation:rolar 45s linear infinite}
 .faixa-logos:hover .trilho,.faixa-logos:focus-within .trilho{animation-play-state:paused}
 @keyframes rolar{to{transform:translateX(-50%)}}
-.logo-item{flex:none;height:64px;display:flex;align-items:center;justify-content:center;padding:0 32px;background:none;border:0;cursor:pointer;color:#8E9894;opacity:.85;transition:color .2s,opacity .2s}
-.logo-item img{height:30px;width:auto;max-width:130px;object-fit:contain;filter:grayscale(1);opacity:.6;transition:filter .2s,opacity .2s}
+.logo-item{flex:none;width:170px;height:64px;display:flex;align-items:center;justify-content:center;padding:0 18px;background:none;border:0;cursor:pointer;color:#8E9894;opacity:.85;transition:color .2s,opacity .2s;-webkit-appearance:none;appearance:none}
+.logo-item img{display:block;width:auto;height:auto;max-width:100%;max-height:30px;filter:grayscale(1);opacity:.6;transition:filter .2s,opacity .2s}
 .logo-item .nome-ctr{font-weight:600;font-size:.9rem;letter-spacing:.1em;color:#A7B0AC;text-transform:uppercase;white-space:nowrap}
 .logo-item.com-logo .nome-ctr{display:none}
 .logo-item:hover,.logo-item[aria-pressed="true"]{color:var(--verde);opacity:1}
 .logo-item:hover img,.logo-item[aria-pressed="true"] img{filter:none;opacity:1}
-@media (max-width:600px){.logo-item{height:56px;padding:0 20px}.logo-item img{height:24px;max-width:110px}.trilho{animation-duration:35s}}
+@media (max-width:600px){.logo-item{width:118px;height:56px;padding:0 12px}.logo-item img{max-height:24px}.trilho{animation-duration:32s}.faixa-logos{-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}}
 @media (prefers-reduced-motion:reduce){.trilho{animation:none}.faixa-logos{overflow-x:auto;-webkit-mask-image:none;mask-image:none}}
 
 /* Imóveis */
